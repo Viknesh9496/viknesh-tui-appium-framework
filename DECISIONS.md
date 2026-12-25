@@ -18,6 +18,10 @@ They follow the user journeys that decide whether a release is usable: logging i
 - Riu Madeira shows rating 5 but the icons show about 4.5.
 - Board type and destination text appear in German while the rest of the app is in English.
 
+**Corrections needed**
+- The password visibility check timed out in the test run. It was changed to verify the field text and the Show/Hide password icon.
+- The app accepts a future date of birth and allows login.
+
 ## With more time
 Date boundary checks, full-list scrolling checks, invalid input cases, cloud execution, and richer logging.
 
