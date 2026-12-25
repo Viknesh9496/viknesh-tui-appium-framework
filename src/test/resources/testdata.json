@@ -1,0 +1,12 @@
+{
+  "validUser": { "username": "viknesh", "password": "Test@123" },
+  "errors": { "required": "Required" },
+  "hotel": {
+    "name": "H10 London Waterloo",
+    "nameInAllTab": "Hotel: H10 London Waterloo",
+    "rating": "4",
+    "boardType": "Ohne Verpflegung",
+    "price": "$1,280"
+  },
+  "holiday": { "name": "Riu Madeira", "nameInAllTab": "Holiday: Riu Madeira" }
+}

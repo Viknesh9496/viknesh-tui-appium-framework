@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="TestSuite" time="222.132" tests="5" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\91875\viknesh-tui-appium-framework\target\test-classes;C:\Users\91875\viknesh-tui-appium-framework\target\classes;C:\Users\91875\.m2\repository\io\appium\java-client\11.1.0\java-client-11.1.0.jar;C:\Users\91875\.m2\repository\com\google\code\gson\gson\2.15.0\gson-2.15.0.jar;C:\Users\91875\.m2\repository\com\google\errorprone\error_prone_annotations\2.50.0\error_prone_annotations-2.50.0.jar;C:\Users\91875\.m2\repository\net\bytebuddy\byte-buddy\1.18.17\byte-buddy-1.18.17.jar;C:\Users\91875\.m2\repository\org\slf4j\slf4j-api\2.0.20\slf4j-api-2.0.20.jar;C:\Users\91875\.m2\repository\org\jspecify\jspecify\1.0.1\jspecify-1.0.1.jar;C:\Users\91875\.m2\repository\org\seleniumhq\selenium\selenium-api\4.50.0\selenium-api-4.50.0.jar;C:\Users\91875\.m2\repository\org\seleniumhq\selenium\selenium-support\4.50.0\selenium-support-4.50.0.jar;C:\Users\91875\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\91875\.m2\repository\com\google\guava\guava\33.7.1-jre\guava-33.7.1-jre.jar;C:\Users\91875\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\91875\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\91875\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\91875\.m2\repository\org\seleniumhq\selenium\selenium-json\4.50.0\selenium-json-4.50.0.jar;C:\Users\91875\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.50.0\selenium-remote-driver-4.50.0.jar;C:\Users\91875\.m2\repository\io\opentelemetry\opentelemetry-api\1.66.0\opentelemetry-api-1.66.0.jar;C:\Users\91875\.m2\repository\io\opentelemetry\opentelemetry-context\1.66.0\opentelemetry-context-1.66.0.jar;C:\Users\91875\.m2\repository\io\opentelemetry\opentelemetry-common\1.66.0\opentelemetry-common-1.66.0.jar;C:\Users\91875\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.66.0\opentelemetry-exporter-logging-1.66.0.jar;C:\Users\91875\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.66.0\opentelemetry-sdk-common-1.66.0.jar;C:\Users\91875\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.66.0\opentelemetry-sdk-extension-autoconfigure-spi-1.66.0.jar;C:\Users\91875\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.66.0\opentelemetry-sdk-extension-autoconfigure-1.66.0.jar;C:\Users\91875\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.66.0\opentelemetry-sdk-trace-1.66.0.jar;C:\Users\91875\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.66.0\opentelemetry-sdk-1.66.0.jar;C:\Users\91875\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.66.0\opentelemetry-sdk-metrics-1.66.0.jar;C:\Users\91875\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.66.0\opentelemetry-sdk-logs-1.66.0.jar;C:\Users\91875\.m2\repository\org\seleniumhq\selenium\selenium-http\4.50.0\selenium-http-4.50.0.jar;C:\Users\91875\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.50.0\selenium-manager-4.50.0.jar;C:\Users\91875\.m2\repository\org\seleniumhq\selenium\selenium-os\4.50.0\selenium-os-4.50.0.jar;C:\Users\91875\.m2\repository\io\cucumber\cucumber-java\8.1.0\cucumber-java-8.1.0.jar;C:\Users\91875\.m2\repository\io\cucumber\cucumber-core\8.1.0\cucumber-core-8.1.0.jar;C:\Users\91875\.m2\repository\io\cucumber\cucumber-gherkin\8.1.0\cucumber-gherkin-8.1.0.jar;C:\Users\91875\.m2\repository\io\cucumber\cucumber-gherkin-messages\8.1.0\cucumber-gherkin-messages-8.1.0.jar;C:\Users\91875\.m2\repository\io\cucumber\gherkin\43.0.0\gherkin-43.0.0.jar;C:\Users\91875\.m2\repository\io\cucumber\messages\35.0.0\messages-35.0.0.jar;C:\Users\91875\.m2\repository\io\cucumber\messages-ndjson\0.6.0\messages-ndjson-0.6.0.jar;C:\Users\91875\.m2\repository\io\cucumber\pretty-formatter\4.3.0\pretty-formatter-4.3.0.jar;C:\Users\91875\.m2\repository\io\cucumber\query\16.4.0\query-16.4.0.jar;C:\Users\91875\.m2\repository\io\cucumber\teamcity-formatter\0.5.0\teamcity-formatter-0.5.0.jar;C:\Users\91875\.m2\repository\io\cucumber\testng-xml-formatter\0.11.0\testng-xml-formatter-0.11.0.jar;C:\Users\91875\.m2\repository\io\cucumber\usage-formatter\0.4.0\usage-formatter-0.4.0.jar;C:\Users\91875\.m2\repository\io\cucumber\tag-expressions\11.2.0\tag-expressions-11.2.0.jar;C:\Users\91875\.m2\repository\io\cucumber\cucumber-expressions\20.2.0\cucumber-expressions-20.2.0.jar;C:\Users\91875\.m2\repository\io\cucumber\cucumber-json-formatter\0.5.0\cucumber-json-formatter-0.5.0.jar;C:\Users\91875\.m2\repository\io\cucumber\datatable\8.1.0\datatable-8.1.0.jar;C:\Users\91875\.m2\repository\io\cucumber\cucumber-plugin\8.1.0\cucumber-plugin-8.1.0.jar;C:\Users\91875\.m2\repository\io\cucumber\docstring\8.1.0\docstring-8.1.0.jar;C:\Users\91875\.m2\repository\io\cucumber\html-formatter\24.4.0\html-formatter-24.4.0.jar;C:\Users\91875\.m2\repository\io\cucumber\junit-xml-formatter\0.17.0\junit-xml-formatter-0.17.0.jar;C:\Users\91875\.m2\repository\io\cucumber\ci-environment\15.1.0\ci-environment-15.1.0.jar;C:\Users\91875\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\91875\.m2\repository\io\cucumber\cucumber-testng\8.1.0\cucumber-testng-8.1.0.jar;C:\Users\91875\.m2\repository\org\testng\testng\7.12.0\testng-7.12.0.jar;C:\Users\91875\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\91875\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\91875\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.22.1\jackson-databind-2.22.1.jar;C:\Users\91875\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.22\jackson-annotations-2.22.jar;C:\Users\91875\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.22.1\jackson-core-2.22.1.jar;C:\Users\91875\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.22.1\jackson-datatype-jdk8-2.22.1.jar;C:\Users\91875\.m2\repository\org\slf4j\slf4j-simple\2.0.17\slf4j-simple-2.0.17.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-25.0.5.10002-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\91875\AppData\Local\Temp\surefire11786004719978090548\surefirebooter-20261225162930217_3.jar C:\Users\91875\AppData\Local\Temp\surefire11786004719978090548 2026-12-25T16-29-29_698-jvmRun1 surefire-20261225162930217_1tmp surefire_0-20261225162930217_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\91875\viknesh-tui-appium-framework\target\test-classes;C:\Users\91875\viknesh-tui-appium-framework\target\classes;C:\Users\91875\.m2\repository\io\appium\java-client\11.1.0\java-client-11.1.0.jar;C:\Users\91875\.m2\repository\com\google\code\gson\gson\2.15.0\gson-2.15.0.jar;C:\Users\91875\.m2\repository\com\google\errorprone\error_prone_annotations\2.50.0\error_prone_annotations-2.50.0.jar;C:\Users\91875\.m2\repository\net\bytebuddy\byte-buddy\1.18.17\byte-buddy-1.18.17.jar;C:\Users\91875\.m2\repository\org\slf4j\slf4j-api\2.0.20\slf4j-api-2.0.20.jar;C:\Users\91875\.m2\repository\org\jspecify\jspecify\1.0.1\jspecify-1.0.1.jar;C:\Users\91875\.m2\repository\org\seleniumhq\selenium\selenium-api\4.50.0\selenium-api-4.50.0.jar;C:\Users\91875\.m2\repository\org\seleniumhq\selenium\selenium-support\4.50.0\selenium-support-4.50.0.jar;C:\Users\91875\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\91875\.m2\repository\com\google\guava\guava\33.7.1-jre\guava-33.7.1-jre.jar;C:\Users\91875\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\91875\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\91875\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\91875\.m2\repository\org\seleniumhq\selenium\selenium-json\4.50.0\selenium-json-4.50.0.jar;C:\Users\91875\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.50.0\selenium-remote-driver-4.50.0.jar;C:\Users\91875\.m2\repository\io\opentelemetry\opentelemetry-api\1.66.0\opentelemetry-api-1.66.0.jar;C:\Users\91875\.m2\repository\io\opentelemetry\opentelemetry-context\1.66.0\opentelemetry-context-1.66.0.jar;C:\Users\91875\.m2\repository\io\opentelemetry\opentelemetry-common\1.66.0\opentelemetry-common-1.66.0.jar;C:\Users\91875\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.66.0\opentelemetry-exporter-logging-1.66.0.jar;C:\Users\91875\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.66.0\opentelemetry-sdk-common-1.66.0.jar;C:\Users\91875\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.66.0\opentelemetry-sdk-extension-autoconfigure-spi-1.66.0.jar;C:\Users\91875\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.66.0\opentelemetry-sdk-extension-autoconfigure-1.66.0.jar;C:\Users\91875\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.66.0\opentelemetry-sdk-trace-1.66.0.jar;C:\Users\91875\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.66.0\opentelemetry-sdk-1.66.0.jar;C:\Users\91875\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.66.0\opentelemetry-sdk-metrics-1.66.0.jar;C:\Users\91875\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.66.0\opentelemetry-sdk-logs-1.66.0.jar;C:\Users\91875\.m2\repository\org\seleniumhq\selenium\selenium-http\4.50.0\selenium-http-4.50.0.jar;C:\Users\91875\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.50.0\selenium-manager-4.50.0.jar;C:\Users\91875\.m2\repository\org\seleniumhq\selenium\selenium-os\4.50.0\selenium-os-4.50.0.jar;C:\Users\91875\.m2\repository\io\cucumber\cucumber-java\8.1.0\cucumber-java-8.1.0.jar;C:\Users\91875\.m2\repository\io\cucumber\cucumber-core\8.1.0\cucumber-core-8.1.0.jar;C:\Users\91875\.m2\repository\io\cucumber\cucumber-gherkin\8.1.0\cucumber-gherkin-8.1.0.jar;C:\Users\91875\.m2\repository\io\cucumber\cucumber-gherkin-messages\8.1.0\cucumber-gherkin-messages-8.1.0.jar;C:\Users\91875\.m2\repository\io\cucumber\gherkin\43.0.0\gherkin-43.0.0.jar;C:\Users\91875\.m2\repository\io\cucumber\messages\35.0.0\messages-35.0.0.jar;C:\Users\91875\.m2\repository\io\cucumber\messages-ndjson\0.6.0\messages-ndjson-0.6.0.jar;C:\Users\91875\.m2\repository\io\cucumber\pretty-formatter\4.3.0\pretty-formatter-4.3.0.jar;C:\Users\91875\.m2\repository\io\cucumber\query\16.4.0\query-16.4.0.jar;C:\Users\91875\.m2\repository\io\cucumber\teamcity-formatter\0.5.0\teamcity-formatter-0.5.0.jar;C:\Users\91875\.m2\repository\io\cucumber\testng-xml-formatter\0.11.0\testng-xml-formatter-0.11.0.jar;C:\Users\91875\.m2\repository\io\cucumber\usage-formatter\0.4.0\usage-formatter-0.4.0.jar;C:\Users\91875\.m2\repository\io\cucumber\tag-expressions\11.2.0\tag-expressions-11.2.0.jar;C:\Users\91875\.m2\repository\io\cucumber\cucumber-expressions\20.2.0\cucumber-expressions-20.2.0.jar;C:\Users\91875\.m2\repository\io\cucumber\cucumber-json-formatter\0.5.0\cucumber-json-formatter-0.5.0.jar;C:\Users\91875\.m2\repository\io\cucumber\datatable\8.1.0\datatable-8.1.0.jar;C:\Users\91875\.m2\repository\io\cucumber\cucumber-plugin\8.1.0\cucumber-plugin-8.1.0.jar;C:\Users\91875\.m2\repository\io\cucumber\docstring\8.1.0\docstring-8.1.0.jar;C:\Users\91875\.m2\repository\io\cucumber\html-formatter\24.4.0\html-formatter-24.4.0.jar;C:\Users\91875\.m2\repository\io\cucumber\junit-xml-formatter\0.17.0\junit-xml-formatter-0.17.0.jar;C:\Users\91875\.m2\repository\io\cucumber\ci-environment\15.1.0\ci-environment-15.1.0.jar;C:\Users\91875\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\91875\.m2\repository\io\cucumber\cucumber-testng\8.1.0\cucumber-testng-8.1.0.jar;C:\Users\91875\.m2\repository\org\testng\testng\7.12.0\testng-7.12.0.jar;C:\Users\91875\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\91875\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\91875\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.22.1\jackson-databind-2.22.1.jar;C:\Users\91875\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.22\jackson-annotations-2.22.jar;C:\Users\91875\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.22.1\jackson-core-2.22.1.jar;C:\Users\91875\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.22.1\jackson-datatype-jdk8-2.22.1.jar;C:\Users\91875\.m2\repository\org\slf4j\slf4j-simple\2.0.17\slf4j-simple-2.0.17.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\91875"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-11-17"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-25.0.5.10002-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\91875\viknesh-tui-appium-framework"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\91875\AppData\Local\Temp\surefire11786004719978090548\surefirebooter-20261225162930217_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="25.0.5.1+2-LTS"/>
+    <property name="user.name" value="91875"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-25.0.5.1+2"/>
+    <property name="localRepository" value="C:\Users\91875\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\91875\AppData\Local\Temp\"/>
+    <property name="java.version" value="25.0.5.1"/>
+    <property name="user.dir" value="C:\Users\91875\viknesh-tui-appium-framework"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-25.0.5.10002-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-25.0.5.10002-hotspot\bin;C:\ffmpeg\bin;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Users\91875\AppData\Local\Programs\Python\Launcher\;C:\Users\91875\AppData\Local\Microsoft\WindowsApps;C:\Users\91875\AppData\Local\Programs\Microsoft VS Code\bin;C:\ProgramData\chocolatey\bin;C:\Program Files\Git\cmd;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\nodejs\;C:\Users\91875\AppData\Local\Programs\Python\Launcher\;C:\Users\91875\AppData\Local\Microsoft\WindowsApps;C:\Users\91875\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\91875\AppData\Roaming\npm;C:\Users\91875\AppData\Local\Android\Sdk\platform-tools;C:\Tools\apache-maven-3.9.16-bin\apache-maven-3.9.16\bin;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="25.0.5.1+2-LTS"/>
+    <property name="stdin.encoding" value="Cp1252"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="runScenario[&quot;A user logs in and sees hotels and holidays&quot;, &quot;Log in and browse search results&quot;](1)" classname="com.tui.challenge.runner.TestRunner" time="89.561">
+    <system-out><![CDATA[
+@smoke
+&amp#27;[1mScenario:&amp#27;[22m A user logs in and sees hotels and holidays &amp#27;[90m# src/test/resources/features/login.feature:4&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mthe user is on the login screen&amp#27;[39m             &amp#27;[90m# com.tui.challenge.steps.LoginSteps.theUserIsOnTheLoginScreen()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe user logs in with valid details&amp#27;[39m          &amp#27;[90m# com.tui.challenge.steps.LoginSteps.theUserLogsIn()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe All tab is selected&amp#27;[39m                      &amp#27;[90m# com.tui.challenge.steps.ResultsSteps.allTabIsSelected()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mboth a hotel and a holiday are listed&amp#27;[39m         &amp#27;[90m# com.tui.challenge.steps.ResultsSteps.hotelAndHolidayAreListed()&amp#27;[39m
+        &amp#27;[34mEmbedding A user logs in and sees hotels and holidays [image/png 2062449 bytes]&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[[TestNG-PoolService-1] INFO com.tui.challenge.driver.DriverManager - Appium session started
+[TestNG-PoolService-1] INFO com.tui.challenge.driver.DriverManager - Appium session closed
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Tabs filter the search results&quot;, &quot;Log in and browse search results&quot;](2)" classname="com.tui.challenge.runner.TestRunner" time="38.453">
+    <system-out><![CDATA[
+@smoke
+&amp#27;[1mScenario:&amp#27;[22m Tabs filter the search results           &amp#27;[90m# src/test/resources/features/login.feature:11&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mthe user has logged in&amp#27;[39m                   &amp#27;[90m# com.tui.challenge.steps.LoginSteps.theUserHasLoggedIn()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe user opens the Hotels tab&amp#27;[39m             &amp#27;[90m# com.tui.challenge.steps.ResultsSteps.openHotels()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe first listing is the expected hotel&amp#27;[39m   &amp#27;[90m# com.tui.challenge.steps.ResultsSteps.firstListingIsHotel()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe user opens the Holidays tab&amp#27;[39m           &amp#27;[90m# com.tui.challenge.steps.ResultsSteps.openHolidays()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe first listing is the expected holiday&amp#27;[39m &amp#27;[90m# com.tui.challenge.steps.ResultsSteps.firstListingIsHoliday()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe user opens the All tab&amp#27;[39m                &amp#27;[90m# com.tui.challenge.steps.ResultsSteps.openAll()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mboth a hotel and a holiday are listed&amp#27;[39m     &amp#27;[90m# com.tui.challenge.steps.ResultsSteps.hotelAndHolidayAreListed()&amp#27;[39m
+        &amp#27;[34mEmbedding Tabs filter the search results [image/png 2061675 bytes]&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[[TestNG-PoolService-1] INFO com.tui.challenge.driver.DriverManager - Appium session started
+[TestNG-PoolService-1] INFO com.tui.challenge.driver.DriverManager - Appium session closed
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;A listing shows its booking details&quot;, &quot;Log in and browse search results&quot;](3)" classname="com.tui.challenge.runner.TestRunner" time="44.953">
+    <system-out><![CDATA[
+@regression
+&amp#27;[1mScenario:&amp#27;[22m A listing shows its booking details                                    &amp#27;[90m# src/test/resources/features/login.feature:21&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mthe user has logged in&amp#27;[39m                                                 &amp#27;[90m# com.tui.challenge.steps.LoginSteps.theUserHasLoggedIn()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe user opens the Hotels tab&amp#27;[39m                                           &amp#27;[90m# com.tui.challenge.steps.ResultsSteps.openHotels()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe first listing shows name, destination, rating, board type and price&amp#27;[39m &amp#27;[90m# com.tui.challenge.steps.ResultsSteps.firstListingShowsDetails()&amp#27;[39m
+        &amp#27;[34mEmbedding A listing shows its booking details [image/png 1832952 bytes]&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[[TestNG-PoolService-1] INFO com.tui.challenge.driver.DriverManager - Appium session started
+[TestNG-PoolService-1] INFO com.tui.challenge.driver.DriverManager - Appium session closed
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Mandatory fields block the login&quot;, &quot;Log in and browse search results&quot;](4)" classname="com.tui.challenge.runner.TestRunner" time="24.143">
+    <system-out><![CDATA[
+@regression
+&amp#27;[1mScenario:&amp#27;[22m Mandatory fields block the login               &amp#27;[90m# src/test/resources/features/login.feature:27&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mthe user is on the login screen&amp#27;[39m                &amp#27;[90m# com.tui.challenge.steps.LoginSteps.theUserIsOnTheLoginScreen()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe user submits the form&amp#27;[39m                       &amp#27;[90m# com.tui.challenge.steps.LoginSteps.theUserSubmitsTheForm()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mall three fields show the required error&amp#27;[39m        &amp#27;[90m# com.tui.challenge.steps.LoginSteps.allFieldsAreRequired()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe user enters a username and password&amp#27;[39m         &amp#27;[90m# com.tui.challenge.steps.LoginSteps.theUserEntersCredentials()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mthe user submits the form&amp#27;[39m                        &amp#27;[90m# com.tui.challenge.steps.LoginSteps.theUserSubmitsTheForm()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22monly the date of birth shows the required error&amp#27;[39m &amp#27;[90m# com.tui.challenge.steps.LoginSteps.onlyDateOfBirthIsRequired()&amp#27;[39m
+        &amp#27;[34mEmbedding Mandatory fields block the login [image/png 53868 bytes]&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[[TestNG-PoolService-1] INFO com.tui.challenge.driver.DriverManager - Appium session started
+[TestNG-PoolService-1] INFO com.tui.challenge.driver.DriverManager - Appium session closed
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;The password can be shown and hidden again&quot;, &quot;Log in and browse search results&quot;](5)" classname="com.tui.challenge.runner.TestRunner" time="20.713">
+    <system-out><![CDATA[
+@smoke
+&amp#27;[1mScenario:&amp#27;[22m The password can be shown and hidden again  &amp#27;[90m# src/test/resources/features/login.feature:36&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mthe user is on the login screen&amp#27;[39m             &amp#27;[90m# com.tui.challenge.steps.LoginSteps.theUserIsOnTheLoginScreen()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe user enters a password&amp#27;[39m                   &amp#27;[90m# com.tui.challenge.steps.LoginSteps.theUserEntersAPassword()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe password is masked&amp#27;[39m                       &amp#27;[90m# com.tui.challenge.steps.LoginSteps.passwordIsMasked()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe user taps the password visibility button&amp#27;[39m &amp#27;[90m# com.tui.challenge.steps.LoginSteps.theUserTapsTheVisibilityButton()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe password is visible&amp#27;[39m                      &amp#27;[90m# com.tui.challenge.steps.LoginSteps.passwordIsVisible()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe user taps the password visibility button&amp#27;[39m &amp#27;[90m# com.tui.challenge.steps.LoginSteps.theUserTapsTheVisibilityButton()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe password is masked&amp#27;[39m                       &amp#27;[90m# com.tui.challenge.steps.LoginSteps.passwordIsMasked()&amp#27;[39m
+        &amp#27;[34mEmbedding The password can be shown and hidden again [image/png 47289 bytes]&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[[TestNG-PoolService-1] INFO com.tui.challenge.driver.DriverManager - Appium session started
+[TestNG-PoolService-1] INFO com.tui.challenge.driver.DriverManager - Appium session closed
+]]></system-err>
+  </testcase>
+</testsuite>

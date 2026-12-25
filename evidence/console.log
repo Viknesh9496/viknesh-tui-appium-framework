@@ -1,0 +1,103 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------------< com.tui:challenge >--------------------------
+[INFO] Building challenge 1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ challenge ---
+[INFO] Deleting C:\Users\91875\viknesh-tui-appium-framework\target
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ challenge ---
+[INFO] skip non existing resourceDirectory C:\Users\91875\viknesh-tui-appium-framework\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ challenge ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ challenge ---
+[INFO] Copying 3 resources from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ challenge ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 12 source files with javac [debug release 17] to target\test-classes
+[WARNING] /C:/Users/91875/viknesh-tui-appium-framework/src/test/java/com/tui/challenge/runner/TestRunner.java:[12,33] io.cucumber.testng.AbstractTestNGCucumberTests in io.cucumber.testng has been deprecated and marked for removal
+[WARNING] /C:/Users/91875/viknesh-tui-appium-framework/src/test/java/com/tui/challenge/runner/TestRunner.java:[8,2] io.cucumber.testng.CucumberOptions in io.cucumber.testng has been deprecated and marked for removal
+[INFO] /C:/Users/91875/viknesh-tui-appium-framework/src/test/java/com/tui/challenge/pages/BasePage.java: Some input files use or override a deprecated API.
+[INFO] /C:/Users/91875/viknesh-tui-appium-framework/src/test/java/com/tui/challenge/pages/BasePage.java: Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --- surefire:3.5.3:test (default-test) @ challenge ---
+[INFO] Using auto detected provider org.apache.maven.surefire.testng.TestNGProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running TestSuite
+
+@smoke
+Scenario: A user logs in and sees hotels and holidays # src/test/resources/features/login.feature:4
+[TestNG-PoolService-1] INFO com.tui.challenge.driver.DriverManager - Appium session started
+  ? Given the user is on the login screen             # com.tui.challenge.steps.LoginSteps.theUserIsOnTheLoginScreen()
+  ? When the user logs in with valid details          # com.tui.challenge.steps.LoginSteps.theUserLogsIn()
+  ? Then the All tab is selected                      # com.tui.challenge.steps.ResultsSteps.allTabIsSelected()
+  ? And both a hotel and a holiday are listed         # com.tui.challenge.steps.ResultsSteps.hotelAndHolidayAreListed()
+        Embedding A user logs in and sees hotels and holidays [image/png 2062449 bytes]
+[TestNG-PoolService-1] INFO com.tui.challenge.driver.DriverManager - Appium session closed
+
+@smoke
+Scenario: Tabs filter the search results           # src/test/resources/features/login.feature:11
+[TestNG-PoolService-1] INFO com.tui.challenge.driver.DriverManager - Appium session started
+  ? Given the user has logged in                   # com.tui.challenge.steps.LoginSteps.theUserHasLoggedIn()
+  ? When the user opens the Hotels tab             # com.tui.challenge.steps.ResultsSteps.openHotels()
+  ? Then the first listing is the expected hotel   # com.tui.challenge.steps.ResultsSteps.firstListingIsHotel()
+  ? When the user opens the Holidays tab           # com.tui.challenge.steps.ResultsSteps.openHolidays()
+  ? Then the first listing is the expected holiday # com.tui.challenge.steps.ResultsSteps.firstListingIsHoliday()
+  ? When the user opens the All tab                # com.tui.challenge.steps.ResultsSteps.openAll()
+  ? Then both a hotel and a holiday are listed     # com.tui.challenge.steps.ResultsSteps.hotelAndHolidayAreListed()
+        Embedding Tabs filter the search results [image/png 2061675 bytes]
+[TestNG-PoolService-1] INFO com.tui.challenge.driver.DriverManager - Appium session closed
+
+@regression
+Scenario: A listing shows its booking details                                    # src/test/resources/features/login.feature:21
+[TestNG-PoolService-1] INFO com.tui.challenge.driver.DriverManager - Appium session started
+  ? Given the user has logged in                                                 # com.tui.challenge.steps.LoginSteps.theUserHasLoggedIn()
+  ? When the user opens the Hotels tab                                           # com.tui.challenge.steps.ResultsSteps.openHotels()
+  ? Then the first listing shows name, destination, rating, board type and price # com.tui.challenge.steps.ResultsSteps.firstListingShowsDetails()
+        Embedding A listing shows its booking details [image/png 1832952 bytes]
+[TestNG-PoolService-1] INFO com.tui.challenge.driver.DriverManager - Appium session closed
+
+@regression
+Scenario: Mandatory fields block the login               # src/test/resources/features/login.feature:27
+[TestNG-PoolService-1] INFO com.tui.challenge.driver.DriverManager - Appium session started
+  ? Given the user is on the login screen                # com.tui.challenge.steps.LoginSteps.theUserIsOnTheLoginScreen()
+  ? When the user submits the form                       # com.tui.challenge.steps.LoginSteps.theUserSubmitsTheForm()
+  ? Then all three fields show the required error        # com.tui.challenge.steps.LoginSteps.allFieldsAreRequired()
+  ? When the user enters a username and password         # com.tui.challenge.steps.LoginSteps.theUserEntersCredentials()
+  ? And the user submits the form                        # com.tui.challenge.steps.LoginSteps.theUserSubmitsTheForm()
+  ? Then only the date of birth shows the required error # com.tui.challenge.steps.LoginSteps.onlyDateOfBirthIsRequired()
+        Embedding Mandatory fields block the login [image/png 53868 bytes]
+[TestNG-PoolService-1] INFO com.tui.challenge.driver.DriverManager - Appium session closed
+
+@smoke
+Scenario: The password can be shown and hidden again  # src/test/resources/features/login.feature:36
+[TestNG-PoolService-1] INFO com.tui.challenge.driver.DriverManager - Appium session started
+  ? Given the user is on the login screen             # com.tui.challenge.steps.LoginSteps.theUserIsOnTheLoginScreen()
+  ? When the user enters a password                   # com.tui.challenge.steps.LoginSteps.theUserEntersAPassword()
+  ? Then the password is masked                       # com.tui.challenge.steps.LoginSteps.passwordIsMasked()
+  ? When the user taps the password visibility button # com.tui.challenge.steps.LoginSteps.theUserTapsTheVisibilityButton()
+  ? Then the password is visible                      # com.tui.challenge.steps.LoginSteps.passwordIsVisible()
+  ? When the user taps the password visibility button # com.tui.challenge.steps.LoginSteps.theUserTapsTheVisibilityButton()
+  ? Then the password is masked                       # com.tui.challenge.steps.LoginSteps.passwordIsMasked()
+        Embedding The password can be shown and hidden again [image/png 47289 bytes]
+[TestNG-PoolService-1] INFO com.tui.challenge.driver.DriverManager - Appium session closed
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 222.1 s -- in TestSuite
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  03:56 min
+[INFO] Finished at: 2026-12-25T16:33:15+05:30
+[INFO] ------------------------------------------------------------------------
