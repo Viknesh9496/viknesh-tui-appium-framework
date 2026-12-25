@@ -39,3 +39,5 @@ Settings are in `src/test/resources/config.properties` and can be overridden wit
 - Android only (an APK was provided).
 - Tested locally on an emulator. Not run on a device cloud.
 - CI workflow: `.github/workflows/tests.yml`.
+**NOTE**
+  Cloud execution is not yet supported or tested.
